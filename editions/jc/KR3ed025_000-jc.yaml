@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3ed025/jc/v1/juan/0
+seq: 0
+front:
+  text: 御藥院方序聖朝以三代相生養之道域民於仁壽唯血氣之屬不能無病又立醫師掌醫之政令如周制而加詳焉醫之術固大概已效之方為前人所寶藏者尤為難得太醫提點榮祿許公暨二三僚友取御藥院壬寅所刊方書板正其訛補其缺求其遺亡而附益之將宏肆流傳俾人人如在良醫左右余嘉其用心從而敘述之自仲景傷寒論論證處方之後後世以方為書者無慮數百家至御藥院號稱大備蓋褒集諸家之善而增損持擇雖湯液齊和昭然無纖芥畸件殆與黃帝內外經扁鵲八十一難相表裡其功用豈淺淺哉云起太山膚寸而合不崇朝而遍雨乎天下格物君子請以是觀之至元丁卯八月九日翰林直學士河東高鳴序
+  hash: sha256:9f87a87ae40d8eea92750daf0a991b082ca4a4bce159c122c26463069911c6af
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ed025_jc_000-d2.h1s1}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 御藥院方
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed025.xml
+hash: sha256:c265398a9b474c8fb75eccbda8f7df610e597f4033d320702b965df12f3f2278
