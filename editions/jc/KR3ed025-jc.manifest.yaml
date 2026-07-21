@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ed025_000-jc.yaml, hash: 'sha256:c265398a9b474c8fb75eccbda8f7df610e597f4033d320702b965df12f3f2278'}
+  - {seq: 0, filename: KR3ed025_000-jc.yaml, hash: 'sha256:0670991560ac7bf9d2f197600743de016ab4e94bc449e8b670c0f76279f17d30'}
   - {seq: 1, filename: KR3ed025_001-jc.yaml, hash: 'sha256:e46180c08f3eeef5fe8f2d5f7f5998062082213fec319d489d8ac4e9ab09a4bf'}
   - {seq: 2, filename: KR3ed025_002-jc.yaml, hash: 'sha256:91487a0d7c759ae3855f4431db2fe4e90e65e058d3f666280b7018a1456e1587'}
   - {seq: 3, filename: KR3ed025_003-jc.yaml, hash: 'sha256:a95d1fa54b57a1e02a377a70d535026f71e2f0b2f4bf26231450ce76bdb00269'}
@@ -30,7 +30,7 @@ assets:
   - {seq: 10, filename: KR3ed025_010-jc.yaml, hash: 'sha256:f1473a288eb955db3bfb3fdf683b678f83a891164b4f047659e2453e34c8a953'}
   - {seq: 11, filename: KR3ed025_011-jc.yaml, hash: 'sha256:2edc8f71bceb22e680ba6fba6588b1dd19865c2da18df303ebb41f7c7e197ee0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed025_000-jc.markers.yaml, hash: 'sha256:9a2ac37bfc8f59585e48e3b945ae7ca4ac28bad8ec215dcf5454f9c1844a2a67'}
+  - {seq: 0, role: markers, filename: assets/KR3ed025_000-jc.markers.yaml, hash: 'sha256:b1e1314ed8fadad0a1265cb1e70911f1e5aff0b36dde8efb8accc47e931b037a'}
   - {seq: 1, role: markers, filename: assets/KR3ed025_001-jc.markers.yaml, hash: 'sha256:c32f1a851b3958bafd7d4d0e8d711bc76e33b777a87de8ec5fd57976f2ed7db4'}
   - {seq: 2, role: markers, filename: assets/KR3ed025_002-jc.markers.yaml, hash: 'sha256:c3f3dfc7c7acfbbc8e6c09a32aad3f63de01150dfd978ac03387c0331f9354e9'}
   - {seq: 3, role: markers, filename: assets/KR3ed025_003-jc.markers.yaml, hash: 'sha256:aa488e5c5aeebf6f6bca09c397b83aaee8558301901e35a55cd5c710fde263c4'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ed025_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 251
   label: 御藥院方序
@@ -10883,4 +10883,4 @@ table_of_contents:
   label: 錢氏白朮散
   type: section
   level: 3
-hash: sha256:1befdbcab93f0c1eda1c4d6b3d3378692fa0c4b8ecdeb6c5b4c99c39e5e3d879
+hash: sha256:43d82c778e728f2554a8f6ce8dfeb7a8f2c4ee7143d048b8e91562599408164c
